@@ -1,0 +1,6 @@
+{
+  "name": "Billionaire Builders",
+  "description": "Riddle tracker with gamification and AI startup idea generator for future Silicon Valley founders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
